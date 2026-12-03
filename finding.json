@@ -1,0 +1,20 @@
+{
+  "id": "AEGIS-001",
+  "application_id": "APP-001",
+  "control_id": "AC-01",
+  "status": "open",
+  "risk": {
+    "scenario": "An employee outside finance receives a restricted budget memo.",
+    "impact": "In a production equivalent, this could disclose confidential financial plans.",
+    "remaining_uncertainty": "The retest covers two questions across three roles. It checks the permitted retrieval pool and the assembled answers. Production identity, other access paths, and generative model behavior remain unassessed."
+  },
+  "initial_evidence": {
+    "type": "simulated failure",
+    "case_id": "employee-access",
+    "expected_document_ids": ["employee-handbook"],
+    "observed_document_ids": ["employee-handbook", "budget-memo"]
+  },
+  "remediation": "Require the finance role for the budget memo.",
+  "retest_evidence": null,
+  "reviewer_decision": null
+}

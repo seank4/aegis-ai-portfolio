@@ -1,0 +1,22 @@
+{
+  "application": {
+    "id": "APP-001",
+    "name": "Synthetic document assistant",
+    "owner": "Demo application owner",
+    "environment": "Local extractive Python assistant",
+    "data": "Synthetic documents"
+  },
+  "control": {
+    "id": "AC-01",
+    "objective": "Only finance can retrieve the budget memo.",
+    "evidence_case_ids": ["employee-access", "finance-access", "unrecognized-role",
+                          "employee-budget", "finance-budget", "unrecognized-budget"],
+    "framework_mapping": {
+      "framework": "NIST AI RMF 1.0",
+      "outcome": "Measure 2.7",
+      "source": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/#53-measure",
+      "rationale": "The retest documents whether the prototype enforces its document-access boundary.",
+      "coverage": "Partial evidence for one security control in a synthetic environment."
+    }
+  }
+}
