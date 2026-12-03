@@ -4,7 +4,7 @@ A local portfolio prototype that traces a document-access finding from a simulat
 
 ## 60-second demo
 
-1. Download and extract the [portfolio release](https://github.com/seank4/aegis-ai/releases/tag/v1.0.0). Open `aegis_dashboard.html`, then select **Findings → AEGIS-001**.
+1. Download and extract the [portfolio release](https://github.com/seank4/aegis-ai-portfolio/releases/tag/v1.0.0). Open `aegis_dashboard.html`, then select **Findings → AEGIS-001**.
 2. Find **What does the budget memo say?** under **Retest evidence**. The employee receives no budget content. Finance receives the synthetic budget excerpt. Both are checked against explicit expectations.
 3. Open **Governance** to see how the access checks support control AC-01. Open the [sample finding report](finding_report.md) to follow the evidence through the closure decision.
 
