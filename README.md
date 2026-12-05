@@ -20,8 +20,6 @@ The standalone preview runs in a browser without setup. The Python-backed app ad
 - **Full local workflow:** On macOS, double-click `Open Aegis Dashboard.command`. On other platforms, run `python3 dashboard.py --open-browser` from the extracted folder. The dashboard requires Python 3.9 or later and binds to the local computer.
 - **Verification:** Run `python3 -m unittest -v` and `python3 verify_export.py .` from the extracted folder.
 
-For a short interview demo, open the finding, compare the employee and finance answers to the direct budget question, run a Python retest, and save a review. Then use **Governance** to show how the control evidence connects to finding ownership and remediation tracking.
-
 ## Replay the portfolio demo
 
 From the project folder, use Python 3.9 or later:
@@ -34,15 +32,7 @@ The command uses a sample reviewer and writes its own copy of the [finding repor
 
 The case starts with a simulated disclosure of a finance-only budget memo. Aegis rejects closure without evidence, runs the current access checks, then rejects closure again until the sample reviewer approves. The employee check confirms the handbook remains accessible and the memo stays restricted. The finance check confirms the authorized user can still retrieve both documents. The report connects those results to the control and records the limits of the local test.
 
-To explain the demo in an interview, read the report first and follow its evidence links. Then point to the closure rule in [finding_workflow.py](finding_workflow.py) and the access checks in [test_retrieval.py](test_retrieval.py). For a manually recorded approval, use the review command below.
-
-### Interview walkthrough
-
-1. **Show the boundary.** Open [document_assistant.py](document_assistant.py) and follow how retrieval filters document IDs before the answer can use their excerpts.
-2. **Show the evidence.** In the report, compare the employee answer with the finance answer. The same question yields different content because their access differs. The unknown role receives no content.
-3. **Show the decision.** Explain the failed closure attempts and how a named approval is stored with passing evidence. Verify the exported files with `python3 verify_export.py demo-output`.
-
-The deterministic assistant makes response expectations exact and repeatable. The suite covers a general inventory question and a direct budget memo question, each across three supplied roles. Production authentication and generative model behavior would require separate implementation and tests.
+The deterministic assistant makes response expectations repeatable. The suite covers two questions across three supplied roles.
 
 ## Assessment scope
 
