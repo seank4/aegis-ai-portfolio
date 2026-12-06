@@ -1,6 +1,6 @@
-# Aegis AI
+# Aegis
 
-Aegis AI is a Python and SQLite assessment workbench for testing role-based document access and tracking findings through remediation and reviewer approval. It records what each test expected and observed, then links that evidence to a saved decision and a checksum-verified export.
+Aegis is a governance and control-testing workbench around a deterministic, synthetic document assistant. It uses Python and SQLite to test role-based document access and to track findings through remediation and reviewer approval. It records what each test expected and observed, then links that evidence to a saved decision and a checksum-verified export.
 
 ## 60-second demo
 
@@ -40,3 +40,7 @@ The demo command produces a fresh report, closed finding, access evidence, and c
 ## Scope and limitations
 
 Aegis uses synthetic documents and a deterministic assistant to make expected answers repeatable. The automated assessment covers one control in the sample application. Additional registry findings can be tracked for remediation. Reviewer names are local attestations, and the exports use unsigned checksums. Production authentication and generative model behavior are outside the scope of this demo.
+
+## License
+
+Aegis is released under the [MIT License](LICENSE).
